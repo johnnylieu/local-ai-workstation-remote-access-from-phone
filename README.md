@@ -25,13 +25,11 @@ This setup provides:
 
 | Component | Specification |
 |---|---|
-| Computer | ASUS ROG GM700 |
-| Operating System | Windows 11 Home |
+| Operating System | Windows 11 |
 | CPU | AMD Ryzen 7 7800X3D |
-| GPU | NVIDIA RTX 5070 |
+| GPU | NVIDIA RTX 5070 Ti |
 | GPU Memory | 12 GB |
 | System Memory | 32 GB |
-| Physical Storage | 1 TB |
 | Dedicated AI Storage | 200 GB VHDX virtual disk |
 
 ## Software
@@ -42,15 +40,14 @@ This setup provides:
 | Ollama | 0.40.22 |
 | Open WebUI Desktop | 0.1.4 |
 | Tailscale | 1.106.6 |
-| Git for Windows | 2.56.1.windows.2 |
 
 ## AI Models
 
 The following models are installed in Ollama:
 
-- `qwen9b-16k-balanced:latest`
+- `qwen9b-16k-balanced:latest` (More effective for prompts with visual attachments and more context)
 - `qwen9b-8k:latest`
-- `qwen3.5:9b`
+- `qwen3.5:9b` (Original used for simple short prompts)
 
 The 16K configuration is used as the primary model because a larger context window is useful when working with longer prompts and visual inputs.
 
@@ -63,22 +60,22 @@ The workstation runs the AI services locally.
 ### Ollama
 
 - Runs the locally installed AI models.
-- Provides the local API at `127.0.0.1:11434`.
+- Provides the local API.
 - Uses a dedicated model storage directory.
 
 ### Open WebUI
 
 - Provides the browser-based chat interface.
 - Connects to the local Ollama service.
-- Runs locally at `http://localhost:8080`.
+- Runs locally at `http://localhost:8080` on desktop. A different custom url is used for mobile to desktop interface.
 - Uses application-level login authentication.
 
 ### Tailscale
 
 - Connects the workstation and mobile device through a private tailnet.
 - Provides remote access without configuring router port forwarding.
-- Uses Tailscale Serve to proxy remote requests to Open WebUI.
-- Funnel is disabled.
+- Uses Tailscale Serve to proxy remote requests to Open WebUI and monitor traffic.
+- Funnel is disabled for this use case.
 
 ## Storage Configuration
 
