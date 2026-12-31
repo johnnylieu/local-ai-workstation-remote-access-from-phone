@@ -1,6 +1,6 @@
 # Local AI Workstation with Remote Phone Access
 
-A locally hosted AI workstation running Open WebUI and Ollama, with remote access from a mobile device through a private Tailscale network.
+A locally hosted AI workstation running Open WebUI and Ollama, with remote access from a mobile device through a virtual private network.
 
 The goal of this project is to run AI models locally on dedicated hardware while allowing access to the Open WebUI interface from another authorized device.
 
@@ -17,9 +17,9 @@ This setup provides:
 - Local AI inference using Ollama.
 - A browser-based interface through Open WebUI.
 - Dedicated storage for AI models and application data.
-- Remote access from a mobile device through Tailscale.
+- Remote access from a mobile device through a virtual private network.
 - Application-level authentication through Open WebUI.
-- Private network access without router port forwarding or public exposure through Tailscale Funnel.
+- Private network access without router port forwarding or public exposure through a virtual private network Funnel.
 
 ## Hardware
 
