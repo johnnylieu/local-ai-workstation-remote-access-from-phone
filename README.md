@@ -6,9 +6,7 @@ The goal of this project is to run AI models locally on dedicated hardware while
 
 ## Demonstration
 
-[![Local AI Workstation Remote Access Demonstration](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
-
-[▶ Watch the full demonstration on YouTube](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Local AI Workstation Remote Access Demonstration](https://img.youtube.com/vi/YOUR_VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=YOUR_VIDEO_ID)
 
 ## Project Overview
 
