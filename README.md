@@ -6,9 +6,9 @@ The goal of this project is to run AI models locally on dedicated hardware while
 
 ## Demonstration
 
-[▶ **Watch the Local AI Workstation Remote Access Demonstration**](assets/videos/local-ai-remote-access-demo.mp4)
+[![Local AI Workstation Remote Access Demonstration](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 
-The demonstration shows the local AI workstation being accessed remotely from a mobile device, including submitting prompts and images through Open WebUI.
+[▶ Watch the full demonstration on YouTube](https://www.youtube.com/watch?v=VIDEO_ID)
 
 ## Project Overview
 
