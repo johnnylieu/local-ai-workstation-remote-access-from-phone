@@ -7,6 +7,7 @@ The goal of this project is to run AI models locally on dedicated hardware while
 ## Demonstration
 
 Click on preview below to play video:
+
 [![Local AI Workstation Remote Access Demonstration](https://img.youtube.com/vi/smsM6sAMeNE/hqdefault.jpg)](https://youtu.be/smsM6sAMeNE)
 
 ## Project Overview
