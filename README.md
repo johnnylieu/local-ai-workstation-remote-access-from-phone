@@ -4,6 +4,12 @@ A locally hosted AI workstation running Open WebUI and Ollama, with remote acces
 
 The goal of this project is to run AI models locally on dedicated hardware while allowing access to the Open WebUI interface from another authorized device.
 
+## Demonstration
+
+[▶ **Watch the Local AI Workstation Remote Access Demonstration**](assets/videos/local-ai-remote-access-demo.mp4)
+
+The demonstration shows the local AI workstation being accessed remotely from a mobile device, including submitting prompts and images through Open WebUI.
+
 ## Project Overview
 
 This setup provides:
@@ -185,14 +191,6 @@ The following functionality has been tested:
 - The workstation receives and responds to prompts submitted remotely.
 
 These tests demonstrate that the remote access workflow works without requiring the mobile device to be connected to the home Wi-Fi network.
-
-## Demonstration
-
-[![Local AI Remote Access Demonstration](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID/hqdefault.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID)
-
-[**▶ Watch the full demonstration on YouTube**](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID)
-
-*Replace `YOUTUBE_VIDEO_ID` with the actual video ID after uploading the demonstration.*
 
 ## Repository Structure
 
